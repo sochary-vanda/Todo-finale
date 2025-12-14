@@ -33,7 +33,7 @@ export default function Todo({ tasks, setTasks }) {
       {tasks.map(task => (
         <li
           key={task.id}
-          className="text-white p-3 mb-3 bg-gray-700 rounded-xl max-w-[290px] ml-9 md:ml-30 md:max-w-[700px] w-full"
+          className="text-white p-3 mb-3 bg-gray-700 rounded-xl max-w-[290px] ml-9 md:ml-43 md:max-w-[700px] w-full"
 
         >
           <div className="flex justify-between items-center">
